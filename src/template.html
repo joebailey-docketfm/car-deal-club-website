@@ -567,7 +567,7 @@ input::placeholder{color:#8a99ad;}
 
       <div style="background:#fff;border:1px solid #e3e9f0;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px;">
         <div style="font-size:22px;font-weight:800;">Member testimonies</div>
-        <div style="font-size:15px;line-height:1.55;color:#2c4566;text-wrap:pretty;">With our members’ permission, we’ll share here how Car Deal Club has saved them money.</div>
+        <div style="font-size:15px;line-height:1.55;color:#2c4566;text-wrap:pretty;">Member testimonies will be updated here soon.</div>
       </div>
     </div>
   </section>
@@ -1177,7 +1177,7 @@ input::placeholder{color:#8a99ad;}
   </footer>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;price&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;£4.99&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Membership&quot;},&quot;showLogin&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home&quot;},&quot;skipLogin&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Preview&quot;},&quot;winnerHeadline&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Our first lucky recipient will be announced here.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Prize draw&quot;},&quot;winnerPrize&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Every member is entered into the monthly draw.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Prize draw&quot;}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;price&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;£4.99&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Membership&quot;},&quot;showLogin&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home&quot;},&quot;skipLogin&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Preview&quot;},&quot;winnerHeadline&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Lucky recipients will be announced here soon.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Prize draw&quot;},&quot;winnerPrize&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Every member is entered into the monthly draw.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Prize draw&quot;}}">
 class Component extends DCLogic {
   threadRef = React.createRef();
   ppRef = React.createRef();
@@ -1503,7 +1503,7 @@ class Component extends DCLogic {
       priceLabel: price, joinUrl: '#/join', isMember, isGuest: !isMember, gateMsg,
       showGuestHeader: !isMember && !onAdmin && page !== 'admin-login', showMemberHeader: isMember && !onAdmin && page !== 'admin-login', showAdminHeader: onAdmin || page === 'admin-login',
       showLogin: (p.showLogin ?? true) && !isMember,
-      winnerHeadline: p.winnerHeadline ?? 'Our first lucky recipient will be announced here.',
+      winnerHeadline: p.winnerHeadline ?? 'Lucky recipients will be announced here soon.',
       winnerPrize: p.winnerPrize ?? 'Every member is entered into the monthly draw.',
       publicNav: nav([['home', 'Home'], ['about', 'About'], ['benefits', 'Member benefits'], ['prizes', 'Giveaways'], ['faqs', 'FAQs'], ['contact', 'Contact']], '#3fae1f', '#0a2d55'),
       memberNav: nav([['ask-john', 'Ask John']], '#55d630', '#fff'),
